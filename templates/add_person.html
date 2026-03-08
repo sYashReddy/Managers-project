@@ -1,0 +1,17 @@
+
+{% extends "base.html" %}
+{% block content %}
+<h2>Add Person</h2>
+{% if error %}
+<div class="alert alert-danger alert-dismissible fade show" role="alert">
+  {{ error }}
+  <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+</div>
+{% endif %}
+<form method="POST">
+<input name="name" class="form-control mb-2" placeholder="Name" value="{{ name or '' }}" required>
+<input name="role" class="form-control mb-2" placeholder="Role" value="{{ role or '' }}" required>
+<input name="email" class="form-control mb-2" placeholder="Email" value="{{ email or '' }}" required>
+<button class="btn btn-primary">Add</button>
+</form>
+{% endblock %}

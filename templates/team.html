@@ -1,0 +1,37 @@
+
+{% extends "base.html" %}
+{% block content %}
+<h2>Team Members</h2>
+{% if request.args.get('error') %}
+<div class="alert alert-danger alert-dismissible fade show" role="alert">
+  {{ request.args.get('error') }}
+  <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+</div>
+{% endif %}
+<div class="mb-3">
+	<form method="POST" action="/assign/{{app_id}}" class="d-flex gap-2 align-items-center">
+		<label class="mb-0">Add person:</label>
+		<select name="person_id" class="form-select form-select-sm" style="width:280px;">
+			<option value="">-- Select a person --</option>
+			{% for p in available %}
+				<option value="{{p.person_id}}">{{p.name}} — {{p.role}}</option>
+			{% endfor %}
+		</select>
+		<button class="btn btn-sm btn-success">Add</button>
+	</form>
+</div>
+<table class="table">
+<tr><th>Name</th><th>Role</th><th>Email</th><th>Actions</th></tr>
+{% for m in members %}
+<tr>
+<td><span class="editable" data-person-id="{{m.person_id}}" data-field="name">{{m.name}}</span></td>
+<td><span class="editable" data-person-id="{{m.person_id}}" data-field="role">{{m.role}}</span></td>
+<td><span class="editable" data-person-id="{{m.person_id}}" data-field="email">{{m.email}}</span></td>
+<td>
+	<button class="btn btn-sm btn-outline-danger remove-from-team" data-app-id="{{app_id}}" data-person-id="{{m.person_id}}">Remove</button>
+	<button class="btn btn-sm btn-outline-secondary delete-person" data-person-id="{{m.person_id}}">Delete</button>
+</td>
+</tr>
+{% endfor %}
+</table>
+{% endblock %}

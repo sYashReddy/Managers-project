@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Edit Person</h2>
+<form method="POST">
+  <input type="hidden" name="next" value="{{ next }}">
+  <div class="mb-2">
+    <label class="form-label">Name</label>
+    <input name="name" class="form-control" value="{{ person.name }}">
+  </div>
+  <div class="mb-2">
+    <label class="form-label">Role</label>
+    <input name="role" class="form-control" value="{{ person.role }}">
+  </div>
+  <div class="mb-2">
+    <label class="form-label">Email</label>
+    <input name="email" class="form-control" value="{{ person.email }}">
+  </div>
+  <button class="btn btn-primary">Save</button>
+</form>
+{% endblock %}

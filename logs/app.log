@@ -1,0 +1,136 @@
+2026-03-07 21:42:47,162 INFO project_portal No backups found; creating initial backup
+2026-03-07 21:42:47,181 INFO project_portal Skipping backup; last backup was 0:00:00.003461 ago (< 6 hours)
+2026-03-08 11:52:51,300 INFO project_portal User logged in: god@infy.com
+2026-03-08 11:53:12,763 INFO project_portal Attempting to acquire lock for sheet=ApplicationTeam (timeout=60) user=god@infy.com
+2026-03-08 11:53:12,765 INFO project_portal Lock acquired for sheet=ApplicationTeam by user=god@infy.com
+2026-03-08 11:53:12,765 INFO project_portal Wrote lock meta for user god@infy.com (sheet=ApplicationTeam)
+2026-03-08 11:53:12,844 INFO project_portal Lock released for sheet=ApplicationTeam by user=god@infy.com
+2026-03-08 11:53:12,844 INFO project_portal Removed lock meta for sheet=ApplicationTeam after release
+2026-03-08 11:53:12,845 INFO project_portal Last backup older than 6 hours (14:10:25.667752); creating backup
+2026-03-08 11:53:16,214 INFO project_portal Attempting to acquire lock for sheet=ApplicationTeam (timeout=60) user=god@infy.com
+2026-03-08 11:53:16,215 INFO project_portal Lock acquired for sheet=ApplicationTeam by user=god@infy.com
+2026-03-08 11:53:16,216 INFO project_portal Wrote lock meta for user god@infy.com (sheet=ApplicationTeam)
+2026-03-08 11:53:16,247 INFO project_portal Lock released for sheet=ApplicationTeam by user=god@infy.com
+2026-03-08 11:53:16,247 INFO project_portal Removed lock meta for sheet=ApplicationTeam after release
+2026-03-08 11:53:16,248 INFO project_portal Skipping backup; last backup was 0:00:03.398999 ago (< 6 hours)
+2026-03-08 11:53:17,434 INFO project_portal Attempting to acquire lock for sheet=ApplicationTeam (timeout=60) user=god@infy.com
+2026-03-08 11:53:17,435 INFO project_portal Lock acquired for sheet=ApplicationTeam by user=god@infy.com
+2026-03-08 11:53:17,435 INFO project_portal Wrote lock meta for user god@infy.com (sheet=ApplicationTeam)
+2026-03-08 11:53:17,475 INFO project_portal Lock released for sheet=ApplicationTeam by user=god@infy.com
+2026-03-08 11:53:17,476 INFO project_portal Removed lock meta for sheet=ApplicationTeam after release
+2026-03-08 11:53:17,477 INFO project_portal Skipping backup; last backup was 0:00:04.627810 ago (< 6 hours)
+2026-03-08 11:56:17,948 INFO project_portal Attempting to acquire lock for sheet=ApplicationTeam (timeout=60) user=god@infy.com
+2026-03-08 11:56:17,949 INFO project_portal Lock acquired for sheet=ApplicationTeam by user=god@infy.com
+2026-03-08 11:56:17,949 INFO project_portal Wrote lock meta for user god@infy.com (sheet=ApplicationTeam)
+2026-03-08 11:56:17,997 INFO project_portal Lock released for sheet=ApplicationTeam by user=god@infy.com
+2026-03-08 11:56:17,997 INFO project_portal Removed lock meta for sheet=ApplicationTeam after release
+2026-03-08 11:56:17,998 INFO project_portal Skipping backup; last backup was 0:03:05.148951 ago (< 6 hours)
+2026-03-08 11:56:19,463 WARNING project_portal Assign request missing person_id for app_id: 1
+2026-03-08 11:56:23,939 INFO project_portal Attempting to acquire lock for sheet=ApplicationTeam (timeout=60) user=god@infy.com
+2026-03-08 11:56:23,940 INFO project_portal Lock acquired for sheet=ApplicationTeam by user=god@infy.com
+2026-03-08 11:56:23,940 INFO project_portal Wrote lock meta for user god@infy.com (sheet=ApplicationTeam)
+2026-03-08 11:56:23,970 INFO project_portal Lock released for sheet=ApplicationTeam by user=god@infy.com
+2026-03-08 11:56:23,971 INFO project_portal Removed lock meta for sheet=ApplicationTeam after release
+2026-03-08 11:56:23,971 INFO project_portal Skipping backup; last backup was 0:03:11.122482 ago (< 6 hours)
+2026-03-08 11:56:27,072 WARNING project_portal Assign request missing person_id for app_id: 1
+2026-03-08 11:57:12,203 INFO project_portal Attempting to acquire lock for sheet=ApplicationTeam (timeout=60) user=god@infy.com
+2026-03-08 11:57:12,204 INFO project_portal Lock acquired for sheet=ApplicationTeam by user=god@infy.com
+2026-03-08 11:57:12,205 INFO project_portal Wrote lock meta for user god@infy.com (sheet=ApplicationTeam)
+2026-03-08 11:57:12,237 INFO project_portal Lock released for sheet=ApplicationTeam by user=god@infy.com
+2026-03-08 11:57:12,237 INFO project_portal Removed lock meta for sheet=ApplicationTeam after release
+2026-03-08 11:57:12,238 INFO project_portal Skipping backup; last backup was 0:03:59.388958 ago (< 6 hours)
+2026-03-08 12:01:39,222 WARNING project_portal Assign request missing person_id for app_id: 1
+2026-03-08 12:01:46,617 INFO project_portal Attempting to acquire lock for sheet=ApplicationTeam (timeout=60) user=god@infy.com
+2026-03-08 12:01:46,618 INFO project_portal Lock acquired for sheet=ApplicationTeam by user=god@infy.com
+2026-03-08 12:01:46,618 INFO project_portal Wrote lock meta for user god@infy.com (sheet=ApplicationTeam)
+2026-03-08 12:01:46,651 INFO project_portal Lock released for sheet=ApplicationTeam by user=god@infy.com
+2026-03-08 12:01:46,652 INFO project_portal Removed lock meta for sheet=ApplicationTeam after release
+2026-03-08 12:01:46,653 INFO project_portal Skipping backup; last backup was 0:08:33.803684 ago (< 6 hours)
+2026-03-08 12:02:02,292 INFO project_portal Attempting to acquire lock for sheet=ApplicationTeam (timeout=60) user=god@infy.com
+2026-03-08 12:02:02,293 INFO project_portal Lock acquired for sheet=ApplicationTeam by user=god@infy.com
+2026-03-08 12:02:02,294 INFO project_portal Wrote lock meta for user god@infy.com (sheet=ApplicationTeam)
+2026-03-08 12:02:02,324 INFO project_portal Lock released for sheet=ApplicationTeam by user=god@infy.com
+2026-03-08 12:02:02,324 INFO project_portal Removed lock meta for sheet=ApplicationTeam after release
+2026-03-08 12:02:02,325 INFO project_portal Skipping backup; last backup was 0:08:49.476178 ago (< 6 hours)
+2026-03-08 12:08:36,348 INFO project_portal User logged in: god@infy.com
+2026-03-08 12:09:05,537 INFO project_portal Attempting to acquire lock for sheet=Projects (timeout=60) user=god@infy.com
+2026-03-08 12:09:05,538 INFO project_portal Lock acquired for sheet=Projects by user=god@infy.com
+2026-03-08 12:09:05,539 INFO project_portal Wrote lock meta for user god@infy.com (sheet=Projects)
+2026-03-08 12:09:05,579 INFO project_portal Lock released for sheet=Projects by user=god@infy.com
+2026-03-08 12:09:05,580 INFO project_portal Removed lock meta for sheet=Projects after release
+2026-03-08 12:09:05,581 INFO project_portal Skipping backup; last backup was 0:15:52.731599 ago (< 6 hours)
+2026-03-08 12:09:52,428 INFO project_portal Attempting to acquire lock for sheet=Applications (timeout=60) user=god@infy.com
+2026-03-08 12:09:52,429 INFO project_portal Lock acquired for sheet=Applications by user=god@infy.com
+2026-03-08 12:09:52,430 INFO project_portal Wrote lock meta for user god@infy.com (sheet=Applications)
+2026-03-08 12:09:52,480 INFO project_portal Lock released for sheet=Applications by user=god@infy.com
+2026-03-08 12:09:52,480 INFO project_portal Removed lock meta for sheet=Applications after release
+2026-03-08 12:09:52,481 INFO project_portal Skipping backup; last backup was 0:16:39.632389 ago (< 6 hours)
+2026-03-08 12:10:05,879 INFO project_portal Attempting to acquire lock for sheet=Applications (timeout=60) user=god@infy.com
+2026-03-08 12:10:05,880 INFO project_portal Lock acquired for sheet=Applications by user=god@infy.com
+2026-03-08 12:10:05,881 INFO project_portal Wrote lock meta for user god@infy.com (sheet=Applications)
+2026-03-08 12:10:05,926 INFO project_portal Lock released for sheet=Applications by user=god@infy.com
+2026-03-08 12:10:05,926 INFO project_portal Removed lock meta for sheet=Applications after release
+2026-03-08 12:10:05,927 INFO project_portal Skipping backup; last backup was 0:16:53.078181 ago (< 6 hours)
+2026-03-08 12:10:11,562 INFO project_portal Attempting to acquire lock for sheet=ApplicationTeam (timeout=60) user=god@infy.com
+2026-03-08 12:10:11,563 INFO project_portal Lock acquired for sheet=ApplicationTeam by user=god@infy.com
+2026-03-08 12:10:11,564 INFO project_portal Wrote lock meta for user god@infy.com (sheet=ApplicationTeam)
+2026-03-08 12:10:11,601 INFO project_portal Lock released for sheet=ApplicationTeam by user=god@infy.com
+2026-03-08 12:10:11,602 INFO project_portal Removed lock meta for sheet=ApplicationTeam after release
+2026-03-08 12:10:11,602 INFO project_portal Skipping backup; last backup was 0:16:58.753337 ago (< 6 hours)
+2026-03-08 12:10:15,327 INFO project_portal Attempting to acquire lock for sheet=ApplicationTeam (timeout=60) user=god@infy.com
+2026-03-08 12:10:15,328 INFO project_portal Lock acquired for sheet=ApplicationTeam by user=god@infy.com
+2026-03-08 12:10:15,328 INFO project_portal Wrote lock meta for user god@infy.com (sheet=ApplicationTeam)
+2026-03-08 12:10:15,369 INFO project_portal Lock released for sheet=ApplicationTeam by user=god@infy.com
+2026-03-08 12:10:15,370 INFO project_portal Removed lock meta for sheet=ApplicationTeam after release
+2026-03-08 12:10:15,371 INFO project_portal Skipping backup; last backup was 0:17:02.521900 ago (< 6 hours)
+2026-03-08 12:20:08,206 INFO project_portal Attempting to acquire lock for sheet=Applications (timeout=60) user=god@infy.com
+2026-03-08 12:20:08,206 INFO project_portal Lock acquired for sheet=Applications by user=god@infy.com
+2026-03-08 12:20:08,207 INFO project_portal Wrote lock meta for user god@infy.com (sheet=Applications)
+2026-03-08 12:20:08,207 INFO project_portal Lock released for sheet=Applications by user=god@infy.com
+2026-03-08 12:20:08,208 INFO project_portal Removed lock meta for sheet=Applications after release
+2026-03-08 12:20:08,208 ERROR project_portal Failed to update application status: [Errno 13] Permission denied: 'data/data.xlsx'
+Traceback (most recent call last):
+  File "D:\projects\project_portal_template\project_portal\app.py", line 273, in update_application_status
+    write_sheet('Applications', apps, user_email=session.get('user_email'))
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\projects\project_portal_template\project_portal\utils\excel_handler.py", line 117, in write_sheet
+    with pd.ExcelWriter(DATA_FILE, engine="openpyxl", mode="a", if_sheet_exists="replace") as writer:
+         ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\projects\project_portal_template\project_portal\.venv\Lib\site-packages\pandas\io\excel\_openpyxl.py", line 62, in __init__
+    super().__init__(
+    ~~~~~~~~~~~~~~~~^
+        path,
+        ^^^^^
+    ...<3 lines>...
+        engine_kwargs=engine_kwargs,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\projects\project_portal_template\project_portal\.venv\Lib\site-packages\pandas\io\excel\_base.py", line 1281, in __init__
+    self._handles = get_handle(
+                    ~~~~~~~~~~^
+        path, mode, storage_options=storage_options, is_text=False
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "D:\projects\project_portal_template\project_portal\.venv\Lib\site-packages\pandas\io\common.py", line 935, in get_handle
+    handle = open(handle, ioargs.mode)
+PermissionError: [Errno 13] Permission denied: 'data/data.xlsx'
+2026-03-08 12:20:51,162 INFO project_portal Attempting to acquire lock for sheet=Applications (timeout=60) user=god@infy.com
+2026-03-08 12:20:51,163 INFO project_portal Lock acquired for sheet=Applications by user=god@infy.com
+2026-03-08 12:20:51,164 INFO project_portal Wrote lock meta for user god@infy.com (sheet=Applications)
+2026-03-08 12:20:51,260 INFO project_portal Lock released for sheet=Applications by user=god@infy.com
+2026-03-08 12:20:51,261 INFO project_portal Removed lock meta for sheet=Applications after release
+2026-03-08 12:20:51,262 INFO project_portal Skipping backup; last backup was 0:27:38.412619 ago (< 6 hours)
+2026-03-08 12:27:35,252 INFO project_portal Attempting to acquire lock for sheet=Applications (timeout=60) user=god@infy.com
+2026-03-08 12:27:35,253 INFO project_portal Lock acquired for sheet=Applications by user=god@infy.com
+2026-03-08 12:27:35,254 INFO project_portal Wrote lock meta for user god@infy.com (sheet=Applications)
+2026-03-08 12:27:35,292 INFO project_portal Lock released for sheet=Applications by user=god@infy.com
+2026-03-08 12:27:35,292 INFO project_portal Removed lock meta for sheet=Applications after release
+2026-03-08 12:27:35,293 INFO project_portal Skipping backup; last backup was 0:34:22.444326 ago (< 6 hours)
+2026-03-08 12:27:40,192 INFO project_portal Attempting to acquire lock for sheet=Applications (timeout=60) user=god@infy.com
+2026-03-08 12:27:40,193 INFO project_portal Lock acquired for sheet=Applications by user=god@infy.com
+2026-03-08 12:27:40,193 INFO project_portal Wrote lock meta for user god@infy.com (sheet=Applications)
+2026-03-08 12:27:40,225 INFO project_portal Lock released for sheet=Applications by user=god@infy.com
+2026-03-08 12:27:40,226 INFO project_portal Removed lock meta for sheet=Applications after release
+2026-03-08 12:27:40,226 INFO project_portal Skipping backup; last backup was 0:34:27.377326 ago (< 6 hours)

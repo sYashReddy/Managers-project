@@ -1,0 +1,25 @@
+
+{% extends "base.html" %}
+{% block content %}
+<h2>People</h2>
+<input id="search" class="form-control mb-3" placeholder="Search..." onkeyup="searchTable()">
+<a href="/add_person" class="btn btn-success mb-3">Add Person</a>
+<table class="table">
+<thead>
+<tr><th>Name</th><th>Role</th><th>Email</th><th>Actions</th></tr>
+</thead>
+<tbody>
+{% for p in people %}
+<tr>
+<td><span class="editable" data-person-id="{{p.person_id}}" data-field="name">{{p.name}}</span></td>
+<td><span class="editable" data-person-id="{{p.person_id}}" data-field="role">{{p.role}}</span></td>
+<td><span class="editable" data-person-id="{{p.person_id}}" data-field="email">{{p.email}}</span></td>
+<td>
+	<!-- Inline editing is enabled; explicit Edit button removed -->
+	<button class="btn btn-sm btn-outline-secondary delete-person" data-person-id="{{p.person_id}}">Delete</button>
+</td>
+</tr>
+{% endfor %}
+</tbody>
+</table>
+{% endblock %}

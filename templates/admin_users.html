@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Pending User Approvals</h2>
+<table class="table">
+<thead><tr><th>Email</th><th>Name</th><th>Action</th></tr></thead>
+<tbody>
+{% for u in pending %}
+<tr>
+<td>{{u.email}}</td>
+<td>{{u.name}}</td>
+<td>
+  <form method="POST" action="/admin/approve" style="display:inline-block;">
+    <input type="hidden" name="email" value="{{u.email}}">
+    <button class="btn btn-sm btn-primary">Approve</button>
+  </form>
+</td>
+</tr>
+{% endfor %}
+</tbody>
+</table>
+ 
+<h2>All Users (from Users sheet)</h2>
+{% if users is none %}
+  <div class="alert alert-info">Users sheet not available.</div>
+{% else %}
+  <table class="table">
+  <thead><tr><th>Email</th><th>Name</th><th>Admin</th><th>Approved</th><th>Action</th></tr></thead>
+  <tbody>
+  {% for u in users %}
+  <tr>
+    <td>{{u.email}}</td>
+    <td>{{u.name}}</td>
+    <td>{{ 'Yes' if u.get('is_admin') else 'No' }}</td>
+    <td>{{ 'Yes' if u.get('approved') else 'No' }}</td>
+    <td>
+      <form method="POST" action="/admin/delete_user" style="display:inline-block;" onsubmit="return confirm('Delete user {{u.email}}? This cannot be undone');">
+        <input type="hidden" name="email" value="{{u.email}}">
+        <button class="btn btn-sm btn-danger">Delete</button>
+      </form>
+    </td>
+  </tr>
+  {% endfor %}
+  </tbody>
+  </table>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,218 @@
+/* Custom styles for Project Portal */
+
+body {
+  font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  background: #f7f9fb;
+  color: #1f2937;
+}
+
+.container {
+  max-width: 1100px;
+}
+
+/* Project list hover effect */
+.list-group-item {
+  transition: transform 180ms ease, box-shadow 180ms ease, font-weight 180ms ease;
+  cursor: pointer;
+}
+.list-group-item:hover {
+  transform: scale(1.02);
+  font-weight: 600;
+  box-shadow: 0 6px 18px rgba(31,41,55,0.08);
+  z-index: 2;
+}
+
+/* Table row hover */
+.table tbody tr {
+  transition: background-color 120ms ease, transform 120ms ease;
+}
+.table tbody tr:hover {
+  background-color: #f1f5f9;
+  transform: translateY(-1px);
+}
+
+/* Editable spans styling */
+.editable {
+  display: inline-block;
+  padding: 2px 6px;
+  border-radius: 6px;
+  transition: background-color 160ms ease, transform 120ms ease;
+}
+.editable:hover {
+  background-color: rgba(99,102,241,0.06);
+  transform: translateY(-1px);
+  text-decoration: underline;
+}
+.editable:active { transform: translateY(0); }
+
+/* Input used for inline editing */
+.form-control-sm {
+  height: calc(1.5em + .5rem + 2px);
+  padding: .25rem .5rem;
+}
+
+/* Flash feedback for saves */
+.flash-success {
+  animation: flashSuccess 1.4s ease;
+}
+@keyframes flashSuccess {
+  0% { background-color: #dcfce7; }
+  70% { background-color: #dcfce7; }
+  100% { background-color: transparent; }
+}
+
+.flash-fail {
+  animation: flashFail 1.4s ease;
+}
+@keyframes flashFail {
+  0% { background-color: #fee2e2; }
+  70% { background-color: #fee2e2; }
+  100% { background-color: transparent; }
+}
+
+/* Header nav */
+nav a.btn {
+  margin-right: 8px;
+}
+
+/* Make the Add button stand out */
+.btn-success {
+  background-image: linear-gradient(180deg, #16a34a, #059669);
+  border: none;
+}
+
+/* Small helper for subtle shadows on cards */
+.card-soft {
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(31,41,55,0.04);
+  padding: 16px;
+}
+
+/* Toast styles */
+#toast-container {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 1200;
+}
+.toast-item {
+  background: white;
+  padding: 10px 14px;
+  border-radius: 8px;
+  box-shadow: 0 6px 20px rgba(2,6,23,0.08);
+  margin-top: 8px;
+  min-width: 180px;
+  font-size: 14px;
+}
+.toast-success { border-left: 4px solid #16a34a; }
+.toast-fail { border-left: 4px solid #dc2626; }
+
+/* Application card styles */
+.app-card { transition: transform 160ms ease, box-shadow 160ms ease; }
+.app-card:hover { transform: translateY(-6px) scale(1.02); box-shadow: 0 12px 30px rgba(2,6,23,0.08); }
+.badge-status { font-size: 12px; padding: 6px 8px; border-radius: 999px; }
+.badge-open { background: rgba(16,185,129,0.12); color: #059669; }
+.badge-closed { background: rgba(248,113,113,0.12); color: #ef4444; }
+.badge-pending { background: rgba(250,204,21,0.12); color: #d97706; }
+
+/* Make project and application cards a consistent size */
+
+:root { --card-equal-min-height: 160px; }
+.project-card, .app-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: var(--card-equal-min-height);
+  padding: 12px !important;
+}
+
+/* Keep controls aligned at the bottom */
+.project-card .actions, .app-card .card-actions { margin-top: auto; }
+
+/* Responsive: allow natural height on very small screens */
+@media (max-width: 576px) {
+  .project-card, .app-card { min-height: 0; }
+  .select-narrow { width: auto; }
+}
+
+/* Status update button and badge animations */
+.status-update-btn {
+  transition: transform 180ms ease, box-shadow 180ms ease, background-color 200ms ease;
+  border-radius: 8px;
+}
+.status-update-btn:active { transform: translateY(1px) scale(0.99); }
+.status-update-btn.pulse {
+  animation: pulseBtn 700ms ease;
+}
+@keyframes pulseBtn {
+  0% { transform: scale(1); box-shadow: 0 0 0 rgba(0,0,0,0); }
+  50% { transform: scale(1.04); box-shadow: 0 8px 18px rgba(2,6,23,0.08); }
+  100% { transform: scale(1); box-shadow: 0 0 0 rgba(0,0,0,0); }
+}
+
+.status-badge-anim {
+  transition: transform 220ms ease, opacity 220ms ease, background-color 220ms ease;
+}
+.status-badge-anim.bump { transform: translateY(-4px) scale(1.02); }
+
+/* Narrow select helper for inline controls */
+.select-narrow { width: 120px; }
+
+/* Back button styles */
+.back-btn {
+  display: inline-grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: linear-gradient(180deg, #ffffff, #f3f6fb);
+  border: 1px solid rgba(2,6,23,0.06);
+  color: #374151;
+  box-shadow: 0 6px 12px rgba(2,6,23,0.04);
+  transition: transform 180ms ease, box-shadow 180ms ease, background-color 160ms ease;
+}
+.back-btn svg { display: block; }
+.back-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 30px rgba(2,6,23,0.08);
+  background: linear-gradient(180deg, #ffffff, #eef6ff);
+}
+.back-btn:active { transform: translateY(0); }
+
+/* subtle pulse when shown */
+.back-btn.pulse {
+  animation: backPulse 900ms ease;
+}
+@keyframes backPulse {
+  0% { box-shadow: 0 6px 12px rgba(2,6,23,0.04); transform: scale(1); }
+  50% { box-shadow: 0 18px 36px rgba(2,6,23,0.08); transform: scale(1.03); }
+  100% { box-shadow: 0 6px 12px rgba(2,6,23,0.04); transform: scale(1); }
+}
+
+/* Project card styles */
+.project-card {
+  background: linear-gradient(180deg, #ffffff 0%, #fbfdff 100%);
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(2,6,23,0.04);
+  transition: transform 180ms ease, box-shadow 180ms ease;
+  position: relative;
+  overflow: hidden;
+}
+.project-card:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 18px 40px rgba(2,6,23,0.08);
+}
+.project-title { font-weight: 700; }
+.project-card .actions { opacity: 0; transform: translateY(8px); transition: all 160ms ease; }
+.project-card:hover .actions { opacity: 1; transform: translateY(0); }
+
+/* Slight colored accent on the left */
+.project-card::before {
+  content: '';
+  position: absolute;
+  left: 0; top: 0; bottom: 0;
+  width: 6px;
+  background: linear-gradient(180deg, rgba(59,130,246,0.9), rgba(79,70,229,0.9));
+}
+

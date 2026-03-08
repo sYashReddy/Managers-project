@@ -1,0 +1,16 @@
+{
+  "admin@example.com": {
+    "email": "admin@example.com",
+    "name": "Administrator",
+    "password_hash": "scrypt:32768:8:1$t7OrULdmtIS5LHa0$4e47900d41528210518c2f37cc747777c39e82d7555bcd9fda60249ac8579907f0007212b70980fa2744483e133c53924cd976ad4f1c44626afad72489271bc1",
+    "is_admin": true,
+    "approved": true
+  },
+  "god@infy.com": {
+    "email": "god@infy.com",
+    "name": "Yash Reddy",
+    "password_hash": "scrypt:32768:8:1$XkijqwH6yEVQqoK8$4fb10ae30f04cda41cd51022b41fe6abf560500b504d612d101d794257ec8a202608a2f1a3158c9674ad36f60d7ca4e82845ec567f014ab5e359f923d422eb09",
+    "is_admin": false,
+    "approved": true
+  }
+}

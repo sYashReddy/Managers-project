@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Lock Management</h2>
+{% if not lock_meta %}
+  <div class="alert alert-info">No lock metadata present (file not locked).</div>
+{% else %}
+  <table class="table">
+    <thead><tr><th>Owner</th><th>Timestamp</th><th>Action</th></tr></thead>
+    <tbody>
+      <tr>
+        <td>{{ lock_meta.owner }}</td>
+        <td>{{ lock_meta.timestamp }}</td>
+        <td>
+          <form method="POST" onsubmit="return confirm('Force-clear lock meta? This removes ownership metadata but will not remove any actual lock file.')">
+            <button class="btn btn-sm btn-danger">Force Clear</button>
+          </form>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+{% endif %}
+{% endblock %}

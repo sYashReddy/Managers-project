@@ -1,0 +1,113 @@
+
+{% extends "base.html" %}
+{% block content %}
+<h2>Applications</h2>
+{% if request.args.get('error') %}
+<div class="alert alert-danger alert-dismissible fade show" role="alert">
+	{{ request.args.get('error') }}
+	<button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+</div>
+{% endif %}
+<div class="mb-3">
+	<form method="POST" action="/applications/{{ project_id }}/add" class="d-flex gap-2 align-items-center">
+		<input name="app_name" class="form-control form-control-sm" placeholder="Application name" required>
+		<select name="status" class="form-select form-select-sm">
+			<option>Open</option>
+			<option>Closed</option>
+			<option>Pending</option>
+		</select>
+		<button class="btn btn-sm btn-success">Create App</button>
+	</form>
+</div>
+<div class="row">
+{% for app in apps %}
+	<div class="col-md-4">
+		<div class="card app-card mb-3 p-3">
+			<div class="d-flex justify-content-between align-items-start">
+				<div>
+					<h5 class="mb-1">{{app.app_name}}</h5>
+					<p class="text-muted small mb-0">{{app.description or ''}}</p>
+				</div>
+				<div class="d-flex flex-column align-items-end">
+					<div class="mt-2">
+						{% set s = app.status.lower() if app.status else '' %}
+						<span id="status-badge-{{ app.app_id }}" class="badge badge-status status-badge-anim {% if s=='open' %}badge-open{% elif s=='closed' %}badge-closed{% else %}badge-pending{% endif %}">{{ app.status }}</span>
+					</div>
+				</div>
+			</div>
+			<div class="mt-3">
+				<div class="d-flex align-items-center">
+					<div>
+						<a href="/team/{{app.app_id}}" class="btn btn-outline-primary btn-sm">View Team</a>
+					</div>
+					<div class="status-controls d-flex gap-2 align-items-center">
+						<select id="status-select-{{ app.app_id }}" class="form-select form-select-sm select-narrow">
+							<option value="Open" {% if app.status and app.status.lower()=='open' %}selected{% endif %}>Open</option>
+							<option value="Closed" {% if app.status and app.status.lower()=='closed' %}selected{% endif %}>Closed</option>
+							<option value="Pending" {% if app.status and app.status.lower()=='pending' %}selected{% endif %}>Pending</option>
+						</select>
+						<button id="status-update-{{ app.app_id }}" onclick="updateStatus({{ app.app_id }}, {{ project_id }}, document.getElementById('status-select-{{ app.app_id }}'))" class="btn btn-sm btn-outline-secondary status-update-btn">Update</button>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+{% endfor %}
+</div>
+<script>
+async function updateStatus(appId, projectId, sel) {
+	const status = sel.value;
+	sel.disabled = true;
+	try {
+		const resp = await fetch(`/applications/${appId}/status`, {
+			method: 'POST',
+			headers: {'X-Requested-With': 'XMLHttpRequest', 'Content-Type': 'application/x-www-form-urlencoded'},
+			body: new URLSearchParams({status: status, project_id: projectId})
+		});
+		if (!resp.ok) {
+			let msg = 'Failed to update status';
+			try { const data = await resp.json(); if (data && data.message) msg = data.message; } catch(e){}
+			showAlert(msg);
+			return;
+		}
+		const data = await resp.json().catch(()=>null);
+		if (data && data.status === 'ok') {
+			const badge = document.getElementById(`status-badge-${appId}`);
+			if (badge) {
+				badge.textContent = data.new_status;
+				badge.classList.remove('badge-open','badge-closed','badge-pending');
+				const cls = data.new_status.toLowerCase()==='open' ? 'badge-open' : (data.new_status.toLowerCase()==='closed' ? 'badge-closed' : 'badge-pending');
+				badge.classList.add(cls);
+			}
+			// animate badge and button to give lively feedback
+			try {
+				const btn = document.getElementById(`status-update-${appId}`);
+				if (btn) {
+					btn.classList.add('pulse');
+					setTimeout(()=>btn.classList.remove('pulse'), 750);
+				}
+				if (badge) {
+					badge.classList.add('bump');
+					setTimeout(()=>badge.classList.remove('bump'), 300);
+				}
+			} catch(e) {}
+		} else {
+			showAlert((data && data.message) ? data.message : 'Update failed');
+		}
+	} catch (e) {
+		showAlert('Network error while updating status');
+	} finally {
+		sel.disabled = false;
+	}
+}
+
+function showAlert(msg) {
+	const container = document.querySelector('.container');
+	const div = document.createElement('div');
+	div.className = 'alert alert-danger alert-dismissible fade show';
+	div.role = 'alert';
+	div.innerHTML = `${msg} <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>`;
+	container.insertBefore(div, container.firstChild);
+}
+</script>
+{% endblock %}
